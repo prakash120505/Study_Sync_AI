@@ -308,7 +308,7 @@ If you have ideas, suggestions, or improvements, feel free to:
 
 ## 👩‍💻 Created By
 
-**Tejaswini Reddy**
+**Prakash Ramineedi**
 
 ---
 
